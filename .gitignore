@@ -1,0 +1,15 @@
+meshFile.msh
+tempGeometry.geo
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+.vscode/
+.idea/
+
+.env
+.venv/
+
+*.log
+.DS_Store
